@@ -1,0 +1,23 @@
+body {
+ background-color: black;
+ background-image: url(assets/gambit\ legal.jpg);
+ background-repeat: no-repeat;
+ background-size: cover;
+ color:magenta;
+}
+
+img { 
+height: 300;
+border: 5px solid magenta;
+border-radius: 20px;
+}
+footer p{
+ color: mediumvioletred;   
+}
+
+h1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: mediumvioletred;
+    font-size: xx-large;
+    padding: 50px;
+}
